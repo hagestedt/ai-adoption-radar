@@ -1,0 +1,99 @@
+/* Adam Hagestedt — personal brand tokens (Garnet system)
+   Import this, then style with var(--brand), var(--text), var(--surface), etc.
+   Light is default; dark applies via .dark class OR system preference. */
+
+:root {
+  /* Garnet ramp */
+  --garnet-50:  #FCF2F4;
+  --garnet-100: #F7E4E8;
+  --garnet-200: #EFC9D1;
+  --garnet-300: #D99FAD;
+  --garnet-400: #C66B7C;
+  --garnet-500: #A23B50;
+  --garnet-600: #7E2A3A;
+  --garnet-700: #6E2233;
+  --garnet-800: #5A1A28;
+  --garnet-900: #3F1019;
+
+  /* Ink ramp (cool zinc) */
+  --ink-50:  #FAFAFA;
+  --ink-100: #F4F4F5;
+  --ink-200: #E4E4E7;
+  --ink-300: #D4D4D8;
+  --ink-400: #A1A1AA;
+  --ink-500: #71717A;
+  --ink-600: #52525B;
+  --ink-700: #3F3F46;
+  --ink-800: #27272A;
+  --ink-900: #18181B;
+  --ink-950: #141215;
+
+  /* Semantic roles — light */
+  --canvas: #FFFFFF;
+  --surface: var(--ink-50);
+  --surface-2: var(--ink-100);
+  --border: var(--ink-200);
+  --border-strong: var(--ink-300);
+  --text: var(--ink-900);
+  --text-muted: var(--ink-600);
+  --text-subtle: var(--ink-500);
+
+  --brand: var(--garnet-600);
+  --brand-strong: var(--garnet-800);
+  --brand-bright: var(--garnet-500);
+  --brand-tint: var(--garnet-100);
+  --brand-tint-text: var(--garnet-800);
+  --on-brand: #FFFFFF;
+
+  /* Functional states (use sparingly, never compete with garnet) */
+  --success: #3B6D11;
+  --warning: #854F0B;
+  --danger:  #A32D2D;
+  --info:    #185FA5;
+
+  /* Type */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  --radius: 8px;
+  --radius-lg: 12px;
+}
+
+.dark {
+  --canvas: var(--ink-950);
+  --surface: #1C1A1E;
+  --surface-2: #232026;
+  --border: #322E34;
+  --border-strong: #423C45;
+  --text: #F6E9EC;
+  --text-muted: #B8AEB2;
+  --text-subtle: #8C8388;
+
+  --brand: var(--garnet-400);
+  --brand-strong: var(--garnet-500);
+  --brand-bright: var(--garnet-300);
+  --brand-tint: #2A1A20;
+  --brand-tint-text: var(--garnet-300);
+  --on-brand: #2A0E15;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    --canvas: var(--ink-950);
+    --surface: #1C1A1E;
+    --surface-2: #232026;
+    --border: #322E34;
+    --border-strong: #423C45;
+    --text: #F6E9EC;
+    --text-muted: #B8AEB2;
+    --text-subtle: #8C8388;
+
+    --brand: var(--garnet-400);
+    --brand-strong: var(--garnet-500);
+    --brand-bright: var(--garnet-300);
+    --brand-tint: #2A1A20;
+    --brand-tint-text: var(--garnet-300);
+    --on-brand: #2A0E15;
+  }
+}

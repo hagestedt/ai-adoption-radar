@@ -1,0 +1,2973 @@
+{
+  "generated_with_seed": 20260601,
+  "days": 30,
+  "note": "Synthetic but plausible adoption data for offline demos. Not exact real-world counts.",
+  "repos": [
+    {
+      "slug": "langchain-ai/langchain",
+      "display_name": "LangChain",
+      "category": "framework",
+      "description": "Framework for building LLM-powered applications and chains.",
+      "homepage": "https://www.langchain.com"
+    },
+    {
+      "slug": "ggml-org/llama.cpp",
+      "display_name": "llama.cpp",
+      "category": "inference",
+      "description": "LLM inference in C/C++ runnable on commodity hardware.",
+      "homepage": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "slug": "ollama/ollama",
+      "display_name": "Ollama",
+      "category": "inference",
+      "description": "Run and manage large language models locally.",
+      "homepage": "https://ollama.com"
+    },
+    {
+      "slug": "vllm-project/vllm",
+      "display_name": "vLLM",
+      "category": "inference",
+      "description": "High-throughput, memory-efficient LLM serving engine.",
+      "homepage": "https://docs.vllm.ai"
+    },
+    {
+      "slug": "microsoft/autogen",
+      "display_name": "AutoGen",
+      "category": "agents",
+      "description": "Framework for building multi-agent LLM applications.",
+      "homepage": "https://microsoft.github.io/autogen"
+    },
+    {
+      "slug": "crewAIInc/crewAI",
+      "display_name": "CrewAI",
+      "category": "agents",
+      "description": "Framework for orchestrating role-playing autonomous agents.",
+      "homepage": "https://www.crewai.com"
+    },
+    {
+      "slug": "run-llama/llama_index",
+      "display_name": "LlamaIndex",
+      "category": "framework",
+      "description": "Data framework for connecting LLMs to external data (RAG).",
+      "homepage": "https://www.llamaindex.ai"
+    },
+    {
+      "slug": "langgenius/dify",
+      "display_name": "Dify",
+      "category": "platform",
+      "description": "Open-source platform for building and operating LLM apps.",
+      "homepage": "https://dify.ai"
+    },
+    {
+      "slug": "hwchase17/langgraph",
+      "display_name": "LangGraph",
+      "category": "agents",
+      "description": "Library for building stateful, multi-actor LLM agent graphs.",
+      "homepage": "https://langchain-ai.github.io/langgraph"
+    },
+    {
+      "slug": "huggingface/transformers",
+      "display_name": "Transformers",
+      "category": "framework",
+      "description": "State-of-the-art pretrained models for text, vision, and audio.",
+      "homepage": "https://huggingface.co/docs/transformers"
+    },
+    {
+      "slug": "open-webui/open-webui",
+      "display_name": "Open WebUI",
+      "category": "platform",
+      "description": "Self-hosted, extensible web UI for running local LLMs.",
+      "homepage": "https://openwebui.com"
+    },
+    {
+      "slug": "comfyanonymous/ComfyUI",
+      "display_name": "ComfyUI",
+      "category": "platform",
+      "description": "Node-based UI for building generative image/diffusion pipelines.",
+      "homepage": "https://github.com/comfyanonymous/ComfyUI"
+    }
+  ],
+  "snapshots": [
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 94390,
+      "forks": 15096,
+      "open_issues": 1185,
+      "watchers": 1135
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 94450,
+      "forks": 15125,
+      "open_issues": 1176,
+      "watchers": 1138
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 94565,
+      "forks": 15115,
+      "open_issues": 1193,
+      "watchers": 1134
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 94682,
+      "forks": 15129,
+      "open_issues": 1200,
+      "watchers": 1133
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 94953,
+      "forks": 15192,
+      "open_issues": 1258,
+      "watchers": 1139
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 95013,
+      "forks": 15209,
+      "open_issues": 1212,
+      "watchers": 1140
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 95119,
+      "forks": 15230,
+      "open_issues": 1219,
+      "watchers": 1138
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 95181,
+      "forks": 15224,
+      "open_issues": 1212,
+      "watchers": 1147
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 95533,
+      "forks": 15273,
+      "open_issues": 1189,
+      "watchers": 1146
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 95634,
+      "forks": 15318,
+      "open_issues": 1239,
+      "watchers": 1151
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 95742,
+      "forks": 15317,
+      "open_issues": 1268,
+      "watchers": 1152
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 95812,
+      "forks": 15324,
+      "open_issues": 1209,
+      "watchers": 1144
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 95929,
+      "forks": 15358,
+      "open_issues": 1197,
+      "watchers": 1152
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 96038,
+      "forks": 15383,
+      "open_issues": 1248,
+      "watchers": 1155
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 96104,
+      "forks": 15394,
+      "open_issues": 1273,
+      "watchers": 1150
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 96210,
+      "forks": 15394,
+      "open_issues": 1270,
+      "watchers": 1151
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 96275,
+      "forks": 15395,
+      "open_issues": 1254,
+      "watchers": 1150
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 96341,
+      "forks": 15422,
+      "open_issues": 1248,
+      "watchers": 1157
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 96406,
+      "forks": 15437,
+      "open_issues": 1229,
+      "watchers": 1151
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 96520,
+      "forks": 15443,
+      "open_issues": 1236,
+      "watchers": 1159
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 96612,
+      "forks": 15469,
+      "open_issues": 1211,
+      "watchers": 1160
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 96978,
+      "forks": 15503,
+      "open_issues": 1266,
+      "watchers": 1159
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 97089,
+      "forks": 15529,
+      "open_issues": 1198,
+      "watchers": 1164
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 97171,
+      "forks": 15527,
+      "open_issues": 1179,
+      "watchers": 1166
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 97439,
+      "forks": 15591,
+      "open_issues": 1196,
+      "watchers": 1165
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 97535,
+      "forks": 15613,
+      "open_issues": 1264,
+      "watchers": 1172
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 97595,
+      "forks": 15597,
+      "open_issues": 1191,
+      "watchers": 1170
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 97698,
+      "forks": 15650,
+      "open_issues": 1264,
+      "watchers": 1174
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 97802,
+      "forks": 15630,
+      "open_issues": 1216,
+      "watchers": 1176
+    },
+    {
+      "repo_slug": "langchain-ai/langchain",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 97880,
+      "forks": 15644,
+      "open_issues": 1265,
+      "watchers": 1178
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 68535,
+      "forks": 10963,
+      "open_issues": 921,
+      "watchers": 823
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 68600,
+      "forks": 10969,
+      "open_issues": 908,
+      "watchers": 826
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 68686,
+      "forks": 10992,
+      "open_issues": 956,
+      "watchers": 819
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 68780,
+      "forks": 11023,
+      "open_issues": 920,
+      "watchers": 826
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 68855,
+      "forks": 11001,
+      "open_issues": 865,
+      "watchers": 827
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 68925,
+      "forks": 11031,
+      "open_issues": 931,
+      "watchers": 832
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 69020,
+      "forks": 11047,
+      "open_issues": 961,
+      "watchers": 823
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 69076,
+      "forks": 11071,
+      "open_issues": 932,
+      "watchers": 826
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 69141,
+      "forks": 11055,
+      "open_issues": 867,
+      "watchers": 826
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 69220,
+      "forks": 11078,
+      "open_issues": 905,
+      "watchers": 825
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 69284,
+      "forks": 11086,
+      "open_issues": 889,
+      "watchers": 830
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 69393,
+      "forks": 11088,
+      "open_issues": 888,
+      "watchers": 830
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 69479,
+      "forks": 11109,
+      "open_issues": 930,
+      "watchers": 833
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 69544,
+      "forks": 11118,
+      "open_issues": 943,
+      "watchers": 832
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 69646,
+      "forks": 11140,
+      "open_issues": 949,
+      "watchers": 838
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 69727,
+      "forks": 11144,
+      "open_issues": 914,
+      "watchers": 837
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 69824,
+      "forks": 11160,
+      "open_issues": 920,
+      "watchers": 840
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 69882,
+      "forks": 11173,
+      "open_issues": 907,
+      "watchers": 836
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 69989,
+      "forks": 11214,
+      "open_issues": 863,
+      "watchers": 836
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 70090,
+      "forks": 11211,
+      "open_issues": 952,
+      "watchers": 836
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 70147,
+      "forks": 11235,
+      "open_issues": 886,
+      "watchers": 842
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 70242,
+      "forks": 11231,
+      "open_issues": 913,
+      "watchers": 844
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 70298,
+      "forks": 11265,
+      "open_issues": 878,
+      "watchers": 846
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 70366,
+      "forks": 11266,
+      "open_issues": 868,
+      "watchers": 849
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 70449,
+      "forks": 11275,
+      "open_issues": 908,
+      "watchers": 848
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 70519,
+      "forks": 11276,
+      "open_issues": 886,
+      "watchers": 845
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 70578,
+      "forks": 11280,
+      "open_issues": 939,
+      "watchers": 846
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 70636,
+      "forks": 11281,
+      "open_issues": 950,
+      "watchers": 849
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 70706,
+      "forks": 11311,
+      "open_issues": 910,
+      "watchers": 853
+    },
+    {
+      "repo_slug": "ggml-org/llama.cpp",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 70812,
+      "forks": 11326,
+      "open_issues": 869,
+      "watchers": 846
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 97620,
+      "forks": 15632,
+      "open_issues": 1273,
+      "watchers": 1174
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 97898,
+      "forks": 15660,
+      "open_issues": 1320,
+      "watchers": 1178
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 98189,
+      "forks": 15723,
+      "open_issues": 1277,
+      "watchers": 1180
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 98410,
+      "forks": 15738,
+      "open_issues": 1263,
+      "watchers": 1177
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 98691,
+      "forks": 15797,
+      "open_issues": 1271,
+      "watchers": 1189
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 98883,
+      "forks": 15825,
+      "open_issues": 1342,
+      "watchers": 1184
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 99661,
+      "forks": 15934,
+      "open_issues": 1352,
+      "watchers": 1190
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 99846,
+      "forks": 15965,
+      "open_issues": 1268,
+      "watchers": 1199
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 100000,
+      "forks": 15985,
+      "open_issues": 1263,
+      "watchers": 1199
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 100223,
+      "forks": 16022,
+      "open_issues": 1326,
+      "watchers": 1204
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 100406,
+      "forks": 16058,
+      "open_issues": 1306,
+      "watchers": 1200
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 100580,
+      "forks": 16081,
+      "open_issues": 1307,
+      "watchers": 1208
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 100845,
+      "forks": 16117,
+      "open_issues": 1307,
+      "watchers": 1208
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 101051,
+      "forks": 16153,
+      "open_issues": 1316,
+      "watchers": 1215
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 101317,
+      "forks": 16191,
+      "open_issues": 1300,
+      "watchers": 1219
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 101574,
+      "forks": 16261,
+      "open_issues": 1282,
+      "watchers": 1216
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 101858,
+      "forks": 16299,
+      "open_issues": 1294,
+      "watchers": 1221
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 102096,
+      "forks": 16354,
+      "open_issues": 1262,
+      "watchers": 1222
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 102309,
+      "forks": 16350,
+      "open_issues": 1319,
+      "watchers": 1223
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 102542,
+      "forks": 16406,
+      "open_issues": 1305,
+      "watchers": 1225
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 103070,
+      "forks": 16511,
+      "open_issues": 1358,
+      "watchers": 1233
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 103283,
+      "forks": 16533,
+      "open_issues": 1275,
+      "watchers": 1237
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 103492,
+      "forks": 16568,
+      "open_issues": 1303,
+      "watchers": 1237
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 103672,
+      "forks": 16607,
+      "open_issues": 1290,
+      "watchers": 1240
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 103846,
+      "forks": 16606,
+      "open_issues": 1277,
+      "watchers": 1243
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 104795,
+      "forks": 16781,
+      "open_issues": 1281,
+      "watchers": 1262
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 104953,
+      "forks": 16793,
+      "open_issues": 1295,
+      "watchers": 1264
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 105155,
+      "forks": 16821,
+      "open_issues": 1293,
+      "watchers": 1260
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 105329,
+      "forks": 16846,
+      "open_issues": 1280,
+      "watchers": 1262
+    },
+    {
+      "repo_slug": "ollama/ollama",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 105570,
+      "forks": 16904,
+      "open_issues": 1266,
+      "watchers": 1268
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 29230,
+      "forks": 4679,
+      "open_issues": 444,
+      "watchers": 345
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 29394,
+      "forks": 4687,
+      "open_issues": 415,
+      "watchers": 349
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 29492,
+      "forks": 4729,
+      "open_issues": 426,
+      "watchers": 349
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 29664,
+      "forks": 4730,
+      "open_issues": 417,
+      "watchers": 358
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 29785,
+      "forks": 4782,
+      "open_issues": 487,
+      "watchers": 360
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 29893,
+      "forks": 4788,
+      "open_issues": 442,
+      "watchers": 358
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 30029,
+      "forks": 4806,
+      "open_issues": 420,
+      "watchers": 361
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 30195,
+      "forks": 4833,
+      "open_issues": 480,
+      "watchers": 365
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 30281,
+      "forks": 4825,
+      "open_issues": 414,
+      "watchers": 366
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 30408,
+      "forks": 4866,
+      "open_issues": 490,
+      "watchers": 362
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 30530,
+      "forks": 4871,
+      "open_issues": 484,
+      "watchers": 367
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 30618,
+      "forks": 4915,
+      "open_issues": 475,
+      "watchers": 368
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 30777,
+      "forks": 4939,
+      "open_issues": 429,
+      "watchers": 365
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 31113,
+      "forks": 4993,
+      "open_issues": 476,
+      "watchers": 375
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 31199,
+      "forks": 5001,
+      "open_issues": 442,
+      "watchers": 375
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 31359,
+      "forks": 5013,
+      "open_issues": 421,
+      "watchers": 375
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 31465,
+      "forks": 5029,
+      "open_issues": 487,
+      "watchers": 374
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 31568,
+      "forks": 5035,
+      "open_issues": 498,
+      "watchers": 382
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 31812,
+      "forks": 5078,
+      "open_issues": 481,
+      "watchers": 384
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 31917,
+      "forks": 5123,
+      "open_issues": 491,
+      "watchers": 381
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 32076,
+      "forks": 5131,
+      "open_issues": 420,
+      "watchers": 387
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 32221,
+      "forks": 5166,
+      "open_issues": 434,
+      "watchers": 390
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 32366,
+      "forks": 5188,
+      "open_issues": 487,
+      "watchers": 385
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 32483,
+      "forks": 5212,
+      "open_issues": 426,
+      "watchers": 385
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 32621,
+      "forks": 5239,
+      "open_issues": 492,
+      "watchers": 390
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 32779,
+      "forks": 5253,
+      "open_issues": 445,
+      "watchers": 391
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 32899,
+      "forks": 5264,
+      "open_issues": 420,
+      "watchers": 397
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 32993,
+      "forks": 5262,
+      "open_issues": 498,
+      "watchers": 397
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 33101,
+      "forks": 5298,
+      "open_issues": 425,
+      "watchers": 397
+    },
+    {
+      "repo_slug": "vllm-project/vllm",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 33203,
+      "forks": 5300,
+      "open_issues": 482,
+      "watchers": 394
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 31260,
+      "forks": 4990,
+      "open_issues": 482,
+      "watchers": 370
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 31327,
+      "forks": 5023,
+      "open_issues": 431,
+      "watchers": 378
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 31398,
+      "forks": 5038,
+      "open_issues": 493,
+      "watchers": 374
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 31439,
+      "forks": 5034,
+      "open_issues": 409,
+      "watchers": 380
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 31487,
+      "forks": 5036,
+      "open_issues": 438,
+      "watchers": 372
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 31528,
+      "forks": 5044,
+      "open_issues": 437,
+      "watchers": 376
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 31568,
+      "forks": 5054,
+      "open_issues": 458,
+      "watchers": 381
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 31619,
+      "forks": 5077,
+      "open_issues": 456,
+      "watchers": 374
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 31688,
+      "forks": 5073,
+      "open_issues": 440,
+      "watchers": 375
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 31764,
+      "forks": 5092,
+      "open_issues": 500,
+      "watchers": 379
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 31839,
+      "forks": 5096,
+      "open_issues": 464,
+      "watchers": 380
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 31897,
+      "forks": 5097,
+      "open_issues": 479,
+      "watchers": 385
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 31943,
+      "forks": 5126,
+      "open_issues": 442,
+      "watchers": 385
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 31994,
+      "forks": 5119,
+      "open_issues": 436,
+      "watchers": 381
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 32074,
+      "forks": 5126,
+      "open_issues": 447,
+      "watchers": 385
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 32138,
+      "forks": 5157,
+      "open_issues": 415,
+      "watchers": 380
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 32214,
+      "forks": 5164,
+      "open_issues": 506,
+      "watchers": 386
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 32264,
+      "forks": 5171,
+      "open_issues": 411,
+      "watchers": 389
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 32463,
+      "forks": 5189,
+      "open_issues": 492,
+      "watchers": 394
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 32511,
+      "forks": 5218,
+      "open_issues": 498,
+      "watchers": 394
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 32571,
+      "forks": 5193,
+      "open_issues": 500,
+      "watchers": 394
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 32645,
+      "forks": 5210,
+      "open_issues": 472,
+      "watchers": 395
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 32688,
+      "forks": 5220,
+      "open_issues": 411,
+      "watchers": 394
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 32745,
+      "forks": 5237,
+      "open_issues": 409,
+      "watchers": 392
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 32801,
+      "forks": 5244,
+      "open_issues": 504,
+      "watchers": 389
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 32876,
+      "forks": 5245,
+      "open_issues": 504,
+      "watchers": 397
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 32930,
+      "forks": 5261,
+      "open_issues": 456,
+      "watchers": 398
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 32987,
+      "forks": 5276,
+      "open_issues": 427,
+      "watchers": 390
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 33044,
+      "forks": 5268,
+      "open_issues": 504,
+      "watchers": 393
+    },
+    {
+      "repo_slug": "microsoft/autogen",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 33103,
+      "forks": 5285,
+      "open_issues": 436,
+      "watchers": 402
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 19390,
+      "forks": 3114,
+      "open_issues": 354,
+      "watchers": 237
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 19498,
+      "forks": 3114,
+      "open_issues": 292,
+      "watchers": 238
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 19583,
+      "forks": 3125,
+      "open_issues": 303,
+      "watchers": 234
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 19652,
+      "forks": 3163,
+      "open_issues": 355,
+      "watchers": 234
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 19726,
+      "forks": 3175,
+      "open_issues": 304,
+      "watchers": 232
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 19822,
+      "forks": 3160,
+      "open_issues": 317,
+      "watchers": 239
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 19936,
+      "forks": 3193,
+      "open_issues": 327,
+      "watchers": 235
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 20039,
+      "forks": 3204,
+      "open_issues": 276,
+      "watchers": 240
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 20120,
+      "forks": 3232,
+      "open_issues": 345,
+      "watchers": 236
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 20219,
+      "forks": 3226,
+      "open_issues": 290,
+      "watchers": 243
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 20304,
+      "forks": 3231,
+      "open_issues": 300,
+      "watchers": 247
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 20408,
+      "forks": 3270,
+      "open_issues": 365,
+      "watchers": 247
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 20482,
+      "forks": 3296,
+      "open_issues": 328,
+      "watchers": 244
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 20568,
+      "forks": 3301,
+      "open_issues": 331,
+      "watchers": 243
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 20661,
+      "forks": 3321,
+      "open_issues": 300,
+      "watchers": 252
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 20762,
+      "forks": 3326,
+      "open_issues": 293,
+      "watchers": 247
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 20834,
+      "forks": 3330,
+      "open_issues": 342,
+      "watchers": 254
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 20922,
+      "forks": 3363,
+      "open_issues": 364,
+      "watchers": 255
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 20996,
+      "forks": 3378,
+      "open_issues": 365,
+      "watchers": 249
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 21099,
+      "forks": 3370,
+      "open_issues": 349,
+      "watchers": 256
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 21202,
+      "forks": 3381,
+      "open_issues": 287,
+      "watchers": 251
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 21269,
+      "forks": 3419,
+      "open_issues": 343,
+      "watchers": 258
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 21381,
+      "forks": 3439,
+      "open_issues": 285,
+      "watchers": 255
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 21467,
+      "forks": 3448,
+      "open_issues": 356,
+      "watchers": 260
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 21563,
+      "forks": 3453,
+      "open_issues": 339,
+      "watchers": 255
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 21630,
+      "forks": 3454,
+      "open_issues": 299,
+      "watchers": 262
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 21707,
+      "forks": 3480,
+      "open_issues": 355,
+      "watchers": 262
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 21776,
+      "forks": 3475,
+      "open_issues": 285,
+      "watchers": 265
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 21874,
+      "forks": 3486,
+      "open_issues": 366,
+      "watchers": 258
+    },
+    {
+      "repo_slug": "crewAIInc/crewAI",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 21973,
+      "forks": 3529,
+      "open_issues": 311,
+      "watchers": 265
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 35695,
+      "forks": 5696,
+      "open_issues": 527,
+      "watchers": 429
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 35743,
+      "forks": 5724,
+      "open_issues": 478,
+      "watchers": 423
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 35795,
+      "forks": 5733,
+      "open_issues": 477,
+      "watchers": 429
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 35852,
+      "forks": 5738,
+      "open_issues": 512,
+      "watchers": 433
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 35884,
+      "forks": 5760,
+      "open_issues": 529,
+      "watchers": 430
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 35932,
+      "forks": 5760,
+      "open_issues": 506,
+      "watchers": 430
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 35982,
+      "forks": 5749,
+      "open_issues": 549,
+      "watchers": 434
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 36031,
+      "forks": 5775,
+      "open_issues": 465,
+      "watchers": 437
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 36076,
+      "forks": 5752,
+      "open_issues": 541,
+      "watchers": 435
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 36134,
+      "forks": 5777,
+      "open_issues": 545,
+      "watchers": 438
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 36176,
+      "forks": 5771,
+      "open_issues": 495,
+      "watchers": 433
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 36387,
+      "forks": 5832,
+      "open_issues": 547,
+      "watchers": 436
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 36572,
+      "forks": 5866,
+      "open_issues": 541,
+      "watchers": 443
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 36781,
+      "forks": 5888,
+      "open_issues": 471,
+      "watchers": 436
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 36819,
+      "forks": 5872,
+      "open_issues": 495,
+      "watchers": 439
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 36879,
+      "forks": 5898,
+      "open_issues": 510,
+      "watchers": 447
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 36934,
+      "forks": 5894,
+      "open_issues": 539,
+      "watchers": 439
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 36970,
+      "forks": 5928,
+      "open_issues": 504,
+      "watchers": 444
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 37011,
+      "forks": 5919,
+      "open_issues": 512,
+      "watchers": 446
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 37066,
+      "forks": 5939,
+      "open_issues": 473,
+      "watchers": 448
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 37107,
+      "forks": 5928,
+      "open_issues": 496,
+      "watchers": 450
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 37162,
+      "forks": 5936,
+      "open_issues": 537,
+      "watchers": 445
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 37302,
+      "forks": 5949,
+      "open_issues": 550,
+      "watchers": 448
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 37350,
+      "forks": 5961,
+      "open_issues": 473,
+      "watchers": 451
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 37472,
+      "forks": 5979,
+      "open_issues": 504,
+      "watchers": 451
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 37525,
+      "forks": 5989,
+      "open_issues": 484,
+      "watchers": 447
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 37564,
+      "forks": 5997,
+      "open_issues": 479,
+      "watchers": 453
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 37604,
+      "forks": 6015,
+      "open_issues": 496,
+      "watchers": 450
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 37724,
+      "forks": 6048,
+      "open_issues": 468,
+      "watchers": 450
+    },
+    {
+      "repo_slug": "run-llama/llama_index",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 37843,
+      "forks": 6048,
+      "open_issues": 466,
+      "watchers": 454
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 52780,
+      "forks": 8460,
+      "open_issues": 722,
+      "watchers": 633
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 52958,
+      "forks": 8481,
+      "open_issues": 747,
+      "watchers": 636
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 53179,
+      "forks": 8508,
+      "open_issues": 723,
+      "watchers": 640
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 53313,
+      "forks": 8516,
+      "open_issues": 742,
+      "watchers": 644
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 53547,
+      "forks": 8558,
+      "open_issues": 739,
+      "watchers": 638
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 53941,
+      "forks": 8629,
+      "open_issues": 737,
+      "watchers": 643
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 54111,
+      "forks": 8644,
+      "open_issues": 784,
+      "watchers": 649
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 54680,
+      "forks": 8760,
+      "open_issues": 793,
+      "watchers": 651
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 54913,
+      "forks": 8787,
+      "open_issues": 746,
+      "watchers": 656
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 55068,
+      "forks": 8812,
+      "open_issues": 727,
+      "watchers": 663
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 55226,
+      "forks": 8827,
+      "open_issues": 791,
+      "watchers": 661
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 55368,
+      "forks": 8853,
+      "open_issues": 806,
+      "watchers": 667
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 55563,
+      "forks": 8891,
+      "open_issues": 787,
+      "watchers": 668
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 55757,
+      "forks": 8923,
+      "open_issues": 799,
+      "watchers": 670
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 55969,
+      "forks": 8969,
+      "open_issues": 707,
+      "watchers": 670
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 56109,
+      "forks": 8995,
+      "open_issues": 744,
+      "watchers": 672
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 56235,
+      "forks": 9007,
+      "open_issues": 778,
+      "watchers": 671
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 56355,
+      "forks": 9028,
+      "open_issues": 746,
+      "watchers": 677
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 56567,
+      "forks": 9063,
+      "open_issues": 730,
+      "watchers": 682
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 57061,
+      "forks": 9115,
+      "open_issues": 732,
+      "watchers": 685
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 57214,
+      "forks": 9165,
+      "open_issues": 735,
+      "watchers": 683
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 57368,
+      "forks": 9182,
+      "open_issues": 719,
+      "watchers": 685
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 57548,
+      "forks": 9199,
+      "open_issues": 726,
+      "watchers": 686
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 57668,
+      "forks": 9212,
+      "open_issues": 784,
+      "watchers": 687
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 57885,
+      "forks": 9276,
+      "open_issues": 772,
+      "watchers": 695
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 58007,
+      "forks": 9289,
+      "open_issues": 767,
+      "watchers": 699
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 58163,
+      "forks": 9309,
+      "open_issues": 796,
+      "watchers": 694
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 58326,
+      "forks": 9313,
+      "open_issues": 777,
+      "watchers": 695
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 58548,
+      "forks": 9352,
+      "open_issues": 716,
+      "watchers": 699
+    },
+    {
+      "repo_slug": "langgenius/dify",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 58765,
+      "forks": 9406,
+      "open_issues": 765,
+      "watchers": 702
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 9970,
+      "forks": 1589,
+      "open_issues": 228,
+      "watchers": 119
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 10032,
+      "forks": 1601,
+      "open_issues": 173,
+      "watchers": 116
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 10350,
+      "forks": 1655,
+      "open_issues": 180,
+      "watchers": 120
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 10586,
+      "forks": 1677,
+      "open_issues": 234,
+      "watchers": 128
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 10661,
+      "forks": 1714,
+      "open_issues": 180,
+      "watchers": 126
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 10741,
+      "forks": 1717,
+      "open_issues": 237,
+      "watchers": 123
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 10830,
+      "forks": 1743,
+      "open_issues": 177,
+      "watchers": 133
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 10880,
+      "forks": 1747,
+      "open_issues": 191,
+      "watchers": 129
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 10937,
+      "forks": 1749,
+      "open_issues": 217,
+      "watchers": 131
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 11000,
+      "forks": 1745,
+      "open_issues": 177,
+      "watchers": 136
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 11081,
+      "forks": 1792,
+      "open_issues": 187,
+      "watchers": 137
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 11147,
+      "forks": 1764,
+      "open_issues": 220,
+      "watchers": 133
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 11212,
+      "forks": 1798,
+      "open_issues": 215,
+      "watchers": 131
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 11292,
+      "forks": 1816,
+      "open_issues": 165,
+      "watchers": 134
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 11360,
+      "forks": 1801,
+      "open_issues": 237,
+      "watchers": 137
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 11447,
+      "forks": 1850,
+      "open_issues": 205,
+      "watchers": 138
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 11502,
+      "forks": 1826,
+      "open_issues": 224,
+      "watchers": 143
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 11764,
+      "forks": 1882,
+      "open_issues": 187,
+      "watchers": 139
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 11839,
+      "forks": 1888,
+      "open_issues": 175,
+      "watchers": 147
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 11901,
+      "forks": 1901,
+      "open_issues": 154,
+      "watchers": 137
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 11958,
+      "forks": 1896,
+      "open_issues": 171,
+      "watchers": 148
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 12019,
+      "forks": 1909,
+      "open_issues": 233,
+      "watchers": 142
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 12110,
+      "forks": 1930,
+      "open_issues": 168,
+      "watchers": 141
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 12393,
+      "forks": 1962,
+      "open_issues": 212,
+      "watchers": 153
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 12467,
+      "forks": 1993,
+      "open_issues": 168,
+      "watchers": 147
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 12550,
+      "forks": 2028,
+      "open_issues": 161,
+      "watchers": 154
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 12630,
+      "forks": 2027,
+      "open_issues": 222,
+      "watchers": 146
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 12941,
+      "forks": 2054,
+      "open_issues": 210,
+      "watchers": 159
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 13208,
+      "forks": 2093,
+      "open_issues": 201,
+      "watchers": 160
+    },
+    {
+      "repo_slug": "hwchase17/langgraph",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 13430,
+      "forks": 2147,
+      "open_issues": 178,
+      "watchers": 162
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 135970,
+      "forks": 21771,
+      "open_issues": 1671,
+      "watchers": 1632
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 136040,
+      "forks": 21756,
+      "open_issues": 1752,
+      "watchers": 1631
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 136115,
+      "forks": 21796,
+      "open_issues": 1749,
+      "watchers": 1629
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 136163,
+      "forks": 21777,
+      "open_issues": 1731,
+      "watchers": 1634
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 136252,
+      "forks": 21790,
+      "open_issues": 1712,
+      "watchers": 1631
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 136328,
+      "forks": 21811,
+      "open_issues": 1691,
+      "watchers": 1631
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 136415,
+      "forks": 21839,
+      "open_issues": 1733,
+      "watchers": 1634
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 136476,
+      "forks": 21839,
+      "open_issues": 1728,
+      "watchers": 1637
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 136558,
+      "forks": 21858,
+      "open_issues": 1755,
+      "watchers": 1641
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 136645,
+      "forks": 21849,
+      "open_issues": 1671,
+      "watchers": 1634
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 136716,
+      "forks": 21854,
+      "open_issues": 1726,
+      "watchers": 1639
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 136789,
+      "forks": 21898,
+      "open_issues": 1691,
+      "watchers": 1639
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 136856,
+      "forks": 21890,
+      "open_issues": 1672,
+      "watchers": 1637
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 136909,
+      "forks": 21907,
+      "open_issues": 1694,
+      "watchers": 1637
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 136960,
+      "forks": 21923,
+      "open_issues": 1696,
+      "watchers": 1648
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 137020,
+      "forks": 21921,
+      "open_issues": 1704,
+      "watchers": 1645
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 137104,
+      "forks": 21935,
+      "open_issues": 1731,
+      "watchers": 1644
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 137174,
+      "forks": 21940,
+      "open_issues": 1682,
+      "watchers": 1645
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 137233,
+      "forks": 21953,
+      "open_issues": 1709,
+      "watchers": 1649
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 137313,
+      "forks": 21977,
+      "open_issues": 1667,
+      "watchers": 1649
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 137383,
+      "forks": 22000,
+      "open_issues": 1707,
+      "watchers": 1651
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 137460,
+      "forks": 21984,
+      "open_issues": 1670,
+      "watchers": 1652
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 137553,
+      "forks": 21994,
+      "open_issues": 1760,
+      "watchers": 1650
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 137614,
+      "forks": 22011,
+      "open_issues": 1734,
+      "watchers": 1649
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 137698,
+      "forks": 22050,
+      "open_issues": 1747,
+      "watchers": 1651
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 137759,
+      "forks": 22052,
+      "open_issues": 1686,
+      "watchers": 1657
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 137895,
+      "forks": 22076,
+      "open_issues": 1697,
+      "watchers": 1659
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 137945,
+      "forks": 22065,
+      "open_issues": 1680,
+      "watchers": 1660
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 138162,
+      "forks": 22103,
+      "open_issues": 1738,
+      "watchers": 1655
+    },
+    {
+      "repo_slug": "huggingface/transformers",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 138233,
+      "forks": 22122,
+      "open_issues": 1677,
+      "watchers": 1657
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 55200,
+      "forks": 8831,
+      "open_issues": 780,
+      "watchers": 666
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 55362,
+      "forks": 8844,
+      "open_issues": 757,
+      "watchers": 664
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 55610,
+      "forks": 8909,
+      "open_issues": 790,
+      "watchers": 667
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 55749,
+      "forks": 8935,
+      "open_issues": 805,
+      "watchers": 666
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 56012,
+      "forks": 8965,
+      "open_issues": 840,
+      "watchers": 673
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 56191,
+      "forks": 9002,
+      "open_issues": 832,
+      "watchers": 678
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 56326,
+      "forks": 9002,
+      "open_issues": 782,
+      "watchers": 679
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 56523,
+      "forks": 9043,
+      "open_issues": 800,
+      "watchers": 675
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 56665,
+      "forks": 9047,
+      "open_issues": 839,
+      "watchers": 680
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 56801,
+      "forks": 9102,
+      "open_issues": 837,
+      "watchers": 680
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 57026,
+      "forks": 9124,
+      "open_issues": 832,
+      "watchers": 681
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 57421,
+      "forks": 9190,
+      "open_issues": 773,
+      "watchers": 687
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 57600,
+      "forks": 9204,
+      "open_issues": 817,
+      "watchers": 689
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 57787,
+      "forks": 9252,
+      "open_issues": 790,
+      "watchers": 695
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 57937,
+      "forks": 9255,
+      "open_issues": 830,
+      "watchers": 690
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 58187,
+      "forks": 9289,
+      "open_issues": 785,
+      "watchers": 699
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 58379,
+      "forks": 9360,
+      "open_issues": 842,
+      "watchers": 702
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 58600,
+      "forks": 9390,
+      "open_issues": 786,
+      "watchers": 705
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 58829,
+      "forks": 9417,
+      "open_issues": 817,
+      "watchers": 702
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 58971,
+      "forks": 9420,
+      "open_issues": 761,
+      "watchers": 705
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 59210,
+      "forks": 9479,
+      "open_issues": 756,
+      "watchers": 710
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 59425,
+      "forks": 9522,
+      "open_issues": 742,
+      "watchers": 710
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 59622,
+      "forks": 9544,
+      "open_issues": 833,
+      "watchers": 713
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 59762,
+      "forks": 9575,
+      "open_issues": 752,
+      "watchers": 716
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 60005,
+      "forks": 9613,
+      "open_issues": 826,
+      "watchers": 717
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 60211,
+      "forks": 9635,
+      "open_issues": 746,
+      "watchers": 717
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 60467,
+      "forks": 9681,
+      "open_issues": 748,
+      "watchers": 720
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 60617,
+      "forks": 9683,
+      "open_issues": 808,
+      "watchers": 725
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 60777,
+      "forks": 9710,
+      "open_issues": 812,
+      "watchers": 734
+    },
+    {
+      "repo_slug": "open-webui/open-webui",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 60958,
+      "forks": 9748,
+      "open_issues": 762,
+      "watchers": 726
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-26T12:00:00+00:00",
+      "stars": 57360,
+      "forks": 9164,
+      "open_issues": 837,
+      "watchers": 684
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-27T12:00:00+00:00",
+      "stars": 57521,
+      "forks": 9200,
+      "open_issues": 849,
+      "watchers": 689
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-28T12:00:00+00:00",
+      "stars": 57659,
+      "forks": 9238,
+      "open_issues": 767,
+      "watchers": 694
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-29T12:00:00+00:00",
+      "stars": 57791,
+      "forks": 9242,
+      "open_issues": 786,
+      "watchers": 691
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-30T12:00:00+00:00",
+      "stars": 57897,
+      "forks": 9278,
+      "open_issues": 838,
+      "watchers": 694
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-05-31T12:00:00+00:00",
+      "stars": 58074,
+      "forks": 9292,
+      "open_issues": 784,
+      "watchers": 698
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-01T12:00:00+00:00",
+      "stars": 58201,
+      "forks": 9327,
+      "open_issues": 775,
+      "watchers": 700
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-02T12:00:00+00:00",
+      "stars": 58407,
+      "forks": 9364,
+      "open_issues": 773,
+      "watchers": 699
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-03T12:00:00+00:00",
+      "stars": 58601,
+      "forks": 9382,
+      "open_issues": 850,
+      "watchers": 707
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-04T12:00:00+00:00",
+      "stars": 58805,
+      "forks": 9419,
+      "open_issues": 814,
+      "watchers": 702
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-05T12:00:00+00:00",
+      "stars": 58960,
+      "forks": 9427,
+      "open_issues": 806,
+      "watchers": 704
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-06T12:00:00+00:00",
+      "stars": 59118,
+      "forks": 9449,
+      "open_issues": 787,
+      "watchers": 713
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-07T12:00:00+00:00",
+      "stars": 59287,
+      "forks": 9487,
+      "open_issues": 764,
+      "watchers": 711
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-08T12:00:00+00:00",
+      "stars": 59411,
+      "forks": 9502,
+      "open_issues": 850,
+      "watchers": 714
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-09T12:00:00+00:00",
+      "stars": 59551,
+      "forks": 9528,
+      "open_issues": 776,
+      "watchers": 714
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-10T12:00:00+00:00",
+      "stars": 59719,
+      "forks": 9553,
+      "open_issues": 770,
+      "watchers": 713
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-11T12:00:00+00:00",
+      "stars": 59923,
+      "forks": 9590,
+      "open_issues": 770,
+      "watchers": 720
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-12T12:00:00+00:00",
+      "stars": 60096,
+      "forks": 9628,
+      "open_issues": 819,
+      "watchers": 721
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-13T12:00:00+00:00",
+      "stars": 60263,
+      "forks": 9638,
+      "open_issues": 841,
+      "watchers": 722
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-14T12:00:00+00:00",
+      "stars": 60466,
+      "forks": 9692,
+      "open_issues": 806,
+      "watchers": 724
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-15T12:00:00+00:00",
+      "stars": 60577,
+      "forks": 9681,
+      "open_issues": 777,
+      "watchers": 728
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-16T12:00:00+00:00",
+      "stars": 60719,
+      "forks": 9726,
+      "open_issues": 758,
+      "watchers": 730
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-17T12:00:00+00:00",
+      "stars": 60901,
+      "forks": 9758,
+      "open_issues": 756,
+      "watchers": 734
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-18T12:00:00+00:00",
+      "stars": 61084,
+      "forks": 9782,
+      "open_issues": 760,
+      "watchers": 730
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-19T12:00:00+00:00",
+      "stars": 61272,
+      "forks": 9810,
+      "open_issues": 787,
+      "watchers": 731
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-20T12:00:00+00:00",
+      "stars": 61422,
+      "forks": 9831,
+      "open_issues": 815,
+      "watchers": 742
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-21T12:00:00+00:00",
+      "stars": 61613,
+      "forks": 9839,
+      "open_issues": 851,
+      "watchers": 744
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-22T12:00:00+00:00",
+      "stars": 61793,
+      "forks": 9878,
+      "open_issues": 807,
+      "watchers": 744
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-23T12:00:00+00:00",
+      "stars": 61992,
+      "forks": 9918,
+      "open_issues": 763,
+      "watchers": 746
+    },
+    {
+      "repo_slug": "comfyanonymous/ComfyUI",
+      "captured_at": "2026-06-24T12:00:00+00:00",
+      "stars": 62178,
+      "forks": 9951,
+      "open_issues": 788,
+      "watchers": 744
+    }
+  ]
+}
