@@ -26,6 +26,20 @@ duplicated across layers.
 
 ---
 
+## What this demonstrates (for the skeptical reviewer)
+
+The point of this repo is to be *clicked through*. The decisions that separate it from a weekend script:
+
+- **SDK-first, multi-consumer architecture.** All business logic lives in `adoption_radar/`; the REST API, the MCP server, and the CLI are thin consumers that each call one `RadarService` method and hold no analytics logic of their own ([`service.py`](adoption_radar/service.py), [`api/app.py`](api/app.py), [`mcp_server/server.py`](mcp_server/server.py)). Add a fourth interface tomorrow and you write zero new business logic.
+- **A typed error contract that maps cleanly to transports.** The SDK raises typed exceptions (`UnknownRepoError`, `RateLimitError`, `InvalidArgumentError`, …); the API translates each to the right HTTP status (404 / 429 / 400 / 500) and the MCP server serializes them to `{error: {code, message}}` ([`errors.py`](adoption_radar/errors.py), [`api/app.py`](api/app.py)). One source of truth, three transports.
+- **Idempotent storage.** SQLite with a `(repo_slug, captured_at)` composite key and connection-per-call; re-capturing a snapshot updates rather than duplicates, so the refresh job is safe to re-run ([`store.py`](adoption_radar/store.py)).
+- **A hand-rolled D3 chart, not a charting library.** Multi-series line chart with time/linear scales, a bisector that snaps a crosshair + tooltip to the nearest date on hover, monotone-cubic interpolation, and a `ResizeObserver` for responsive redraw ([`frontend/src/components/TrendChart.tsx`](frontend/src/components/TrendChart.tsx)).
+- **Deterministic, offline-first.** A fixed-seed generator produces plausible adoption curves so the whole app runs with no network and no tokens; the live scraper is opt-in ([`seed.py`](adoption_radar/seed.py)).
+
+**Verify it in 60 seconds:** `pip install -e ".[dev]" && pytest -q` → **26 passing**. Then `python -m adoption_radar leaderboard --metric stars --limit 5`.
+
+---
+
 ## Architecture
 
 ```mermaid
@@ -191,13 +205,12 @@ Exposed tools: `list_tracked_tools`, `get_adoption_trend`, `top_movers`,
 
 ## Tests
 
+**26 tests, green** — covering the SDK (store upserts, query analytics, error paths, mocked fetch) and the FastAPI endpoints (via `TestClient`).
+
 ```bash
 source .venv/bin/activate
-pytest -q
+pytest -q     # 26 passed
 ```
-
-Covers the SDK (store upserts, query analytics, error paths, mocked fetch) and
-the FastAPI endpoints (via `TestClient`).
 
 ---
 
